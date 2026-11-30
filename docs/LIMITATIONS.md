@@ -4,6 +4,6 @@
 
 Do not conflate production filtering with unsuccessful experimental temporal learners. Outcomes are bounded by integer representation, parameters and workload.
 
-Historical assessment reports host and ESP32-S3 evidence PASS; experimental learner tests are not production API validation.
+Retained host and ESP32-S3 records report PASS. Experimental learner evaluations are separate from production API validation.
 
 Capacities, timing, and supported parameters are configuration-specific. See the [contract](CONTRACT.md) and [research summary](RESEARCH_SUMMARY.md).
