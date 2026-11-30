@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Limitations — nexora-predict
 
 Do not conflate production filtering with unsuccessful experimental temporal learners. Outcomes are bounded by integer representation, parameters and workload.

@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 cmake_minimum_required(VERSION 3.16)
 project(nexora-predict VERSION 0.1.0 LANGUAGES C)
 
@@ -18,7 +19,7 @@ add_library(nexora_predict
 )
 add_library(nexora::predict ALIAS nexora_predict)
 add_library(predictive_engine ALIAS nexora_predict)
-set_target_properties(nexora_predict PROPERTIES EXPORT_NAME predict)
+set_target_properties(nexora_predict PROPERTIES EXPORT_NAME predict INTERFACE_NEXORA_LICENSE "Apache-2.0")
 target_include_directories(nexora_predict
   PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>

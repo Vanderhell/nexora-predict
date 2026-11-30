@@ -1,3 +1,5 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
 # Research summary — nexora-predict
 
 Original research is closed. No new research is part of packaging.
