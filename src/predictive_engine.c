@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "predictive_engine.h"
 #include <limits.h>
 #include <string.h>

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "temporal_learners.h"
 #include <limits.h>
 #include <stdint.h>

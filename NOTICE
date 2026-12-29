@@ -1,5 +1,5 @@
 NEXORA nexora-predict 0.1.0
 
-This distribution is provided under the NEXORA Evaluation License 1.0. See LICENSE.
-Third-party materials, if any, remain subject to their own license terms and notices.
-This file does not assert or create copyright ownership.
+This distribution is provided under the NEXORA Evaluation License 1.0. See LICENSE. Evaluation use only; no production, customer-facing, revenue-generating, or redistribution rights are granted. This license is source-available and is not an open-source license.
+
+Historical note: Earlier versions of this module were published under Apache-2.0. Any grants applicable to those versions remain subject to the terms that accompanied them.

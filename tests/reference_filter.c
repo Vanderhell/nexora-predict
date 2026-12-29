@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 /* Independent direct-form Q16.16 oracle used by campaign drivers. */
 #include <stdint.h>
 #include <limits.h>

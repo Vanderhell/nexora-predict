@@ -46,6 +46,6 @@ See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS
 
 ## License and version
 
-**NEXORA Evaluation License 1.0**
+**SPDX-License-Identifier:** LicenseRef-NEXORA-Evaluation-1.0
 
-This source is available for free internal evaluation and testing, including by businesses solely to decide whether to obtain a commercial license. Production, customer-facing, revenue-generating, and other operational use requires a separate written commercial license. Redistribution is not permitted. See [LICENSE](LICENSE) for the complete terms. Version 0.1.0 is the initial version and is not mature or certified.
+Licensed under the NEXORA Evaluation License 1.0. See `LICENSE`. Evaluation use only; no production or redistribution rights. Version 0.1.0 is the initial version and is not mature or certified.

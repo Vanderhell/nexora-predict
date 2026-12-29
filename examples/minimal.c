@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "predictive_engine.h"
 #include <stdint.h>
 #include <stddef.h>
@@ -5,7 +6,7 @@
 
 int main(void) {
     pe_context context;
-    union { max_align_t align; unsigned char bytes[4096]; } arena;
+    union { uint64_t align; unsigned char bytes[4096]; } arena;
     const pe_config config = {1u, 64u, 8u, 32u, 2u, 4u, 100u};
     pe_result result;
     size_t need, alignment;

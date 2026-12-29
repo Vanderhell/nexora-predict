@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 /* Synthetic sensor ramp; filter output is a signal, not a failure diagnosis. */
 #include "predictive_engine.h"
 #include <stdint.h>
@@ -6,7 +7,7 @@
 
 int main(void) {
     pe_context context;
-    union { max_align_t align; unsigned char bytes[8192]; } arena;
+    union { uint64_t align; unsigned char bytes[8192]; } arena;
     const pe_config config = {2u, 64u, 8u, 32u, 2u, 4u, 100u};
     pe_result result;
     size_t need, alignment;

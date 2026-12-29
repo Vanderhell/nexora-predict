@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #ifndef PE_TEMPORAL_LEARNERS_H
 #define PE_TEMPORAL_LEARNERS_H
 #include <stddef.h>
