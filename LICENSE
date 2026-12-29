@@ -1,0 +1,37 @@
+NEXORA EVALUATION LICENSE 1.0
+
+Copyright (c) 2026 Vanderhell
+
+This license applies to the NEXORA work identified as nexora-predict (the "Work"), including its source code and accompanying materials, except for third-party materials that are identified as subject to separate license terms.
+
+1. Evaluation permission
+
+The Licensor grants you a free, worldwide, non-exclusive, non-transferable license to access, download, reproduce, modify, compile, and run the Work solely for internal evaluation and testing to determine whether you wish to obtain a commercial license for the Work ("Evaluation Use").
+
+Evaluation Use may be conducted by an individual or by employees, contractors, and professional advisers of an organization, provided they are informed of and comply with this license. Evaluation Use may not be used in production or normal business operations, to provide a product or service to customers or other third parties, to generate revenue, or as part of a commercial product or service.
+
+2. Restrictions
+
+Unless you have a separate written commercial license from the Licensor, you may not:
+- use the Work for production, operational, customer-facing, or revenue-generating purposes;
+- incorporate the Work into a product or service offered to third parties;
+- sell, sublicense, publish, distribute, or otherwise make the Work or a modified version available to others;
+- remove or alter this license or copyright notices in copies you are permitted to make.
+
+You may share copies only with people in your organization who need them for Evaluation Use and are bound by these terms. You are responsible for their compliance.
+
+3. Commercial license
+
+Any use beyond Evaluation Use requires a separate written commercial license from the Licensor. No commercial, production, distribution, or hosting rights are granted by this license.
+
+4. Ownership and termination
+
+The Work is licensed, not sold. The Licensor retains all rights not expressly granted here. This license remains in effect only while you comply with its terms. A breach automatically terminates the permissions granted by this license.
+
+5. Disclaimer
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR WILL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM USE OF THE WORK.
+
+6. License status
+
+This is a source-available evaluation license. It is not an open-source license. No rights are granted to use the Work's names, logos, or trademarks except to identify the Work.
